@@ -1,6 +1,6 @@
 # Third-Party Notices & License Boundaries
 
-The [MIT License](LICENSE) covers DoubaoGO's own bridge, Fcitx 5 keyboard addon, Wayland voice overlay, voice streaming/organization adapters, ClassicUI themes, scripts, tests, and documentation.
+The [MITNC-1.0](LICENSE) source-available license covers DoubaoGO's own bridge, Fcitx 5 keyboard addon, Wayland voice overlay, voice streaming/organization adapters, ClassicUI themes, scripts, tests, and documentation.
 
 This project is an independent, unofficial Linux interoperability effort. It is not affiliated with, sponsored by, or endorsed by ByteDance or Doubao. Users must supply their own official DoubaoIME Windows installer; no proprietary ByteDance binaries, dictionaries, models, or credentials are distributed in this repository.
 
@@ -22,4 +22,4 @@ This project is an independent, unofficial Linux interoperability effort. It is 
 
 ## GPL-3.0 Isolation Note
 
-Patch files under `patches/fcitx5-vinput/` are derived from GPL-3.0 code and are provided exclusively under **GPL-3.0**. They are applied to an external `fcitx5-vinput` checkout at build time and are never compiled into or linked with the MIT-licensed components of this repository. Anyone distributing binaries compiled from a patched `fcitx5-vinput` tree must satisfy GPL-3.0 obligations for those binaries.
+Patch files under `patches/fcitx5-vinput/` are derived from GPL-3.0 code and are provided exclusively under **GPL-3.0**. They are applied to an external `fcitx5-vinput` checkout at build time and are never compiled into or linked with the MITNC-1.0-licensed components of this repository. Anyone distributing binaries compiled from a patched `fcitx5-vinput` tree must satisfy GPL-3.0 obligations for those binaries.

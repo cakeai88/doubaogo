@@ -5,7 +5,7 @@ pkgrel=1
 pkgdesc="Linux Fcitx 5 DoubaoIME 0.9.2.7 neural keyboard and Zero-Wine Wayland voice input"
 arch=('x86_64')
 url="https://github.com/dunova/doubaogo"
-license=('MIT')
+license=('LicenseRef-MITNC-1.0')
 depends=(
   'fcitx5'
   'json-c'

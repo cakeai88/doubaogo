@@ -44,6 +44,6 @@ python3 scripts/headless.py --prefix keyboard -- python3 tests/integration_keybo
 
 ## License Boundaries
 
-- Core repository contributions (`bridge/`, `fcitx5/`, `overlay/`, `voice/`, `themes/`, `scripts/`, `tests/`, docs) are contributed under the [MIT License](LICENSE).
-- Patches under `patches/fcitx5-vinput/` modify GPL-3.0 upstream code and remain under **GPL-3.0**. Keep them strictly isolated from MIT-licensed files.
+- Core repository contributions (`bridge/`, `fcitx5/`, `overlay/`, `voice/`, `themes/`, `scripts/`, `tests/`, docs) are contributed under [MITNC-1.0](LICENSE) (source-available).
+- Patches under `patches/fcitx5-vinput/` modify GPL-3.0 upstream code and remain under **GPL-3.0**. Keep them strictly isolated from MITNC-1.0-licensed files.
 - Do not commit third-party proprietary binaries, copyrighted fonts, or unlicensed protocol code. Any new third-party dependency requires a corresponding entry in [THIRD_PARTY.md](THIRD_PARTY.md).

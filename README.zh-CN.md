@@ -14,7 +14,7 @@
 [![Fcitx 5.1+](https://img.shields.io/badge/Fcitx-5.1+-10B981?style=flat-square&labelColor=101815)](https://fcitx-im.org/)
 [![Wayland / X11](https://img.shields.io/badge/Session-Wayland%20%7C%20X11-0EA5E9?style=flat-square&labelColor=101815)](docs/architecture.md)
 [![Omarchy Ready](https://img.shields.io/badge/Desktop-Omarchy%20Flat%20UI-8BCBB1?style=flat-square&labelColor=101815)](#全新-v130-视觉与交互系统)
-[![License MIT](https://img.shields.io/badge/License-MIT-6366F1?style=flat-square&labelColor=101815)](LICENSE)
+[![License MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-6366F1?style=flat-square&labelColor=101815)](LICENSE)
 
 [痛点对比](#为什么选择-doubaogo) · [实机演示](#动态演示) · [全新 UI](#全新-v130-视觉与交互系统) · [核心能力](#核心能力详解) · [30 秒安装](#快速开始) · [架构与基准](#双平面架构) · [快捷键](#快捷键一览) · [FAQ](#常见问题)
 
@@ -240,6 +240,6 @@ python3 scripts/headless.py --prefix keyboard -- python3 tests/integration_keybo
 
 ## 许可协议
 
-- **仓库核心代码（`bridge/`、`fcitx5/`、`overlay/`、`voice/`、`themes/`、`scripts/`、`tests/` 与文档）**：采用 [MIT 协议](LICENSE) 开源。
-- **上游语音补丁（`patches/fcitx5-vinput/`）**：派生自 `fcitx5-vinput`（`5808fd0`），仅按 **GPL-3.0** 提供并在构建期作用于上游源码树，不与本仓库 MIT 模块混合链接。
+- **仓库核心代码（`bridge/`、`fcitx5/`、`overlay/`、`voice/`、`themes/`、`scripts/`、`tests/` 与文档）**：采用 [MITNC-1.0](LICENSE) 源码可用协议（排除 Anthropic/Claude）。
+- **上游语音补丁（`patches/fcitx5-vinput/`）**：派生自 `fcitx5-vinput`（`5808fd0`），仅按 **GPL-3.0** 提供并在构建期作用于上游源码树，不与本仓库 MITNC-1.0 模块混合链接。
 - **官方豆包输入法 `0.9.2.7` 运行时**：属于字节跳动专有软件，由用户在安装时自行从官方渠道获取，本仓库不托管亦不分发其专有二进制文件。详情见 [THIRD_PARTY.md](THIRD_PARTY.md)。

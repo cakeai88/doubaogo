@@ -13,7 +13,7 @@
 [![Fcitx 5.1+](https://img.shields.io/badge/Fcitx-5.1+-10B981?style=flat-square&labelColor=101815)](https://fcitx-im.org/)
 [![Wayland / X11](https://img.shields.io/badge/Session-Wayland%20%7C%20X11-0EA5E9?style=flat-square&labelColor=101815)](docs/architecture.md)
 [![Omarchy Ready](https://img.shields.io/badge/Desktop-Omarchy%20Flat%20UI-8BCBB1?style=flat-square&labelColor=101815)](#new-v130-ui--visual-system)
-[![License MIT](https://img.shields.io/badge/License-MIT-6366F1?style=flat-square&labelColor=101815)](LICENSE)
+[![License MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-6366F1?style=flat-square&labelColor=101815)](LICENSE)
 
 [Why DoubaoGO](#why-doubaogo) · [Live Demo](#live-demo-in-motion) · [New UI](#new-v130-ui--visual-system) · [Core Capabilities](#core-capabilities) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Shortcuts](#shortcuts) · [FAQ](#faq)
 
@@ -238,6 +238,6 @@ python3 scripts/headless.py --prefix keyboard -- python3 tests/integration_keybo
 
 ## License
 
-- **Core repository (`bridge/`, `fcitx5/`, `overlay/`, `voice/`, `themes/`, `scripts/`, `tests/`, docs)**: [MIT License](LICENSE).
-- **Upstream voice patches (`patches/fcitx5-vinput/`)**: **GPL-3.0**, derived from `fcitx5-vinput` (`5808fd0`) and applied separately to the upstream tree at build time (never linked into the MIT components).
+- **Core repository (`bridge/`, `fcitx5/`, `overlay/`, `voice/`, `themes/`, `scripts/`, `tests/`, docs)**: [MITNC-1.0](LICENSE) (source-available, excludes Anthropic/Claude).
+- **Upstream voice patches (`patches/fcitx5-vinput/`)**: **GPL-3.0**, derived from `fcitx5-vinput` (`5808fd0`) and applied separately to the upstream tree at build time (never linked into the MITNC-1.0 components).
 - **Official DoubaoIME `0.9.2.7` runtime**: Proprietary software owned by ByteDance, supplied by the user and never redistributed by this repository. See [THIRD_PARTY.md](THIRD_PARTY.md) for full notices.
